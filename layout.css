@@ -1,0 +1,80 @@
+.bounds {
+  width: min(1140px, 100% - 30px);
+  margin-inline: auto;
+}
+.pitch,
+.pitch dl,
+.matrix,
+.experience .bounds > div,
+.pricing,
+.thirds,
+.portfolio,
+.contact-grid {
+  display: grid;
+  gap: 30px;
+}
+.pitch dl,
+.ability .matrix,
+#team .thirds {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.benefits .matrix {
+  gap: 5px;
+}
+.ability .matrix,
+.thirds {
+  row-gap: 36px;
+}
+.portfolio {
+  gap: 20px;
+  margin-inline: 10px;
+}
+.experience .bounds > div {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+@media (min-width: 660px) {
+  .benefits .matrix,
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pitch dl,
+  .thirds,
+  #team .thirds,
+  .portfolio {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .portfolio article:nth-child(2) {
+    grid-column: span 2;
+  }
+}
+@media (min-width: 940px) {
+  .pitch,
+  .experience .bounds {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 30px;
+  }
+  .matrix,
+  .benefits .matrix {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .ability .matrix {
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 60px;
+  }
+  .experience .bounds > * {
+    grid-column: 2;
+  }
+  .experience .bounds > div {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pricing {
+    grid-template-columns: 1fr 1.1fr 1fr;
+    gap: 12px;
+    align-items: start;
+  }
+  .contact-grid {
+    grid-template-columns: 42% 42%;
+    justify-content: space-between;
+  }
+}

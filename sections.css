@@ -1,0 +1,440 @@
+.intro {
+  position: relative;
+  min-height: 783px;
+  padding: 40px 0 85px;
+}
+.intro video,
+.intro::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  background: #040613;
+}
+.intro::after {
+  content: "";
+  z-index: -1;
+  background:
+    url(../assets/backgrounds/druplicon.svg) no-repeat 0 0/434px,
+    rgba(0, 0, 0, 0.79);
+}
+.pitch {
+  gap: 105px;
+  text-align: center;
+}
+.pitch h1 {
+  line-height: 1.2;
+}
+.pitch p {
+  margin: 20px auto 55px;
+  font:
+    400 14px/1.57 Montserrat,
+    sans-serif;
+  color: #fffd;
+}
+.pitch .action {
+  width: 220px;
+  min-height: 60px;
+  margin: auto;
+  border-width: 2px;
+}
+.pitch dl {
+  text-align: left;
+  align-content: start;
+}
+.pitch dl > div,
+.experience p {
+  border-left: 3px solid var(--accent);
+  padding: 5px 0 10px 15px;
+  color: #fffb;
+}
+.pitch dt {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.pitch dl > div:first-child dt {
+  font-size: clamp(36px, 11vw, 48px);
+  line-height: 42px;
+  margin-top: -22px;
+}
+.pitch dl > div:first-child dt:after {
+  content: "";
+  display: inline-block;
+  width: clamp(32px, 12vw, 59px);
+  height: 58px;
+  background: url(../assets/icons/cup.png) center/contain no-repeat;
+  margin: -16px 0 0 6px;
+}
+.pitch dd {
+  font:
+    400 12px/1.25 Montserrat,
+    sans-serif;
+}
+.ability {
+  padding-block: var(--space) calc(var(--space) + 10px);
+}
+.ability h2,
+.delivery h2,
+.experience h2 {
+  text-align: start;
+}
+.ability h2,
+.experience h2 {
+  margin-bottom: 20px;
+}
+.ability p {
+  max-width: 500px;
+  margin-bottom: 60px;
+}
+.ability figure,
+.delivery dl > div {
+  background: url(../assets/backgrounds/icon-bg.svg) 0 10px no-repeat;
+  font-size: 14px;
+}
+.ability img,
+.delivery img {
+  margin: 0 0 20px min(13vw, 55px);
+}
+.ability figcaption {
+  max-width: 183px;
+}
+.benefits article {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 14px;
+  padding: 22px 24px 45px;
+  overflow-wrap: anywhere;
+  min-height: 218px;
+  background: white;
+  box-shadow: var(--tile);
+  border-radius: 5px;
+  position: relative;
+  isolation: isolate;
+}
+.benefits span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8892a4;
+}
+.benefits img {
+  position: absolute;
+  inset: auto 0 0 auto;
+  z-index: -1;
+}
+.experience {
+  padding-top: 235px;
+  margin-top: -206px;
+  background:
+    url(../assets/backgrounds/drupal-logo-2.svg) right bottom/min(100%, 1060px) auto no-repeat,
+    var(--night);
+}
+.experience p {
+  max-width: 260px;
+  min-height: 88px;
+}
+.experience a {
+  color: var(--accent);
+}
+.experience img {
+  position: relative;
+  top: 56px;
+  width: min(85%, 735px);
+  margin-top: 54px;
+}
+#rates {
+  text-align: center;
+  background: url(../assets/backgrounds/D-background-opacity.svg) right top/auto 100% no-repeat;
+  padding-block: 100px 48px;
+}
+#rates h2 {
+  color: black;
+}
+#rates p {
+  color: #85899b;
+  margin: 40px auto 30px;
+  max-width: min(470px, 94%);
+}
+#rates > a {
+  color: var(--navy);
+  font-size: 12px;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+.pricing article {
+  text-align: left;
+  padding: 28px 15px;
+  background: white;
+  border: var(--stroke);
+  border-radius: 5px;
+  width: min(100%, 510px);
+  margin-inline: auto;
+  font-size: 14px;
+}
+.pricing article:nth-child(2) {
+  box-shadow: 0 5px 70px #08093322;
+}
+.pricing h3 {
+  color: var(--accent);
+  font-size: 22px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 35px;
+  margin-bottom: 42px;
+}
+.pricing li {
+  padding-left: 30px;
+  background: url(../assets/backgrounds/checkmark.svg) left 4px no-repeat;
+  margin-bottom: 18px;
+  line-height: 1.22;
+}
+.pricing .action {
+  margin-top: 37px;
+}
+.pricing article:not(:nth-child(2)) .action:not(:hover, :focus-visible) {
+  color: var(--accent);
+}
+.delivery {
+  padding-block: 35px 92px;
+}
+.delivery h2 {
+  max-width: 970px;
+}
+.delivery .thirds {
+  justify-items: center;
+}
+.delivery dl > div {
+  width: min(190px, 100%);
+}
+.delivery dt {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.delivery img {
+  margin-bottom: 5px;
+}
+#team h2 {
+  margin-bottom: 20px;
+}
+#team .thirds {
+  padding-inline: 15px;
+  row-gap: 26px;
+}
+#team figure {
+  max-width: 280px;
+  font-size: 12px;
+}
+#team b {
+  display: block;
+  font-size: 16px;
+  margin: 17px 0 5px;
+}
+#team .action {
+  width: 158px;
+  min-height: 34px;
+  padding: 7px;
+  border-color: #ccc;
+  margin: 32px auto 66px;
+}
+.portfolio article {
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+  font-size: 12px;
+}
+.portfolio h3 {
+  font-size: 14px;
+  max-width: 350px;
+}
+.portfolio a:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.portfolio a:hover {
+  text-decoration: underline;
+}
+.portfolio img {
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+}
+.portfolio time {
+  display: block;
+  margin-top: 6px;
+  opacity: 0.5;
+  font-size: 12px;
+}
+.portfolio p {
+  margin-top: 22px;
+}
+.portfolio article > div {
+  padding: 28px 15px 20px;
+}
+.poster {
+  display: grid;
+  min-height: 240px;
+  background: black;
+  color: white;
+}
+.poster img,
+.poster > div {
+  grid-area: 1/1;
+}
+.poster img {
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.poster > div {
+  z-index: 1;
+  align-self: end;
+  background: linear-gradient(transparent, #000a);
+}
+.poster h3 {
+  color: white;
+}
+@media (min-width: 660px) {
+  .intro {
+    min-height: 680px;
+  }
+  .intro:after {
+    background-size: 680px, auto;
+  }
+  .delivery .thirds {
+    justify-items: start;
+  }
+  .portfolio article {
+    min-height: 365px;
+  }
+  .portfolio .excerpt img {
+    height: 180px;
+  }
+}
+@media (min-width: 940px) {
+  .intro {
+    padding-top: 35px;
+    min-height: 603px;
+  }
+  .intro:after {
+    background-size: 868px, auto;
+  }
+  .pitch {
+    margin-top: 63px;
+    column-gap: 30px;
+    text-align: start;
+  }
+  .pitch h1 {
+    font-size: clamp(46px, 5vw, 52px);
+    line-height: 1.15;
+  }
+  .pitch p {
+    font-size: 18px;
+  }
+  .pitch .action {
+    margin-left: 0;
+  }
+  .pitch dl {
+    margin-top: 48px;
+    row-gap: 96px;
+  }
+  .ability {
+    padding-bottom: 200px;
+  }
+  .ability figure,
+  .delivery dl > div {
+    font-size: 16px;
+  }
+  .benefits article {
+    min-height: 292px;
+  }
+  .experience {
+    position: relative;
+    padding-block: 400px 178px;
+    min-height: 982px;
+  }
+  .experience h2 {
+    margin-bottom: 62px;
+  }
+  .experience img {
+    position: absolute;
+    top: auto;
+    bottom: -110px;
+    width: min(42%, 735px);
+  }
+  #rates {
+    padding: 158px 0 30px;
+    background-size: 58% auto;
+  }
+  .pricing article {
+    padding: 68px 28px 60px;
+  }
+  .pricing article:nth-child(2) {
+    margin-top: -28px;
+    font-size: 15.4px;
+    padding: 80px 32px 66px;
+  }
+  .pricing .action {
+    margin-top: 58px;
+  }
+  #rates p {
+    margin-block: 90px 20px;
+  }
+  #team h2 {
+    margin-bottom: 74px;
+  }
+  .delivery {
+    padding-block: 174px 188px;
+  }
+  #team .thirds {
+    justify-items: center;
+    padding: 0;
+    gap: 65px 0;
+  }
+  #team figure {
+    font-size: 16px;
+  }
+  #team .action {
+    margin: 95px auto 62px;
+    width: 248px;
+    min-height: 60px;
+  }
+  .portfolio article {
+    min-height: 475px;
+    font-size: 14px;
+  }
+  .portfolio article > div {
+    padding: 60px 40px 40px;
+  }
+  .portfolio h3 {
+    font-size: 18px;
+  }
+  .portfolio .excerpt img {
+    height: 190px;
+  }
+}
+@media (min-width: 1260px) {
+  .ability figure,
+  .delivery dl > div {
+    margin-left: -55px;
+    padding-left: 55px;
+    width: 255px;
+  }
+  .ability img,
+  .delivery img {
+    margin-left: 0;
+  }
+}
+@media (max-width: 365px) {
+  .pitch p br {
+    display: none;
+  }
+  .pitch dl > div {
+    padding-left: 7px;
+  }
+  .ability img {
+    margin-left: 20px;
+  }
+}

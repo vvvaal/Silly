@@ -1,0 +1,444 @@
+nav {
+  display: grid;
+  grid-template-columns: 154px 42px;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  inset: auto 0 0;
+  background: black;
+  z-index: 5;
+  height: 50px;
+  padding-inline: 18px 4px;
+}
+nav button {
+  height: 42px;
+}
+nav i {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #888;
+  margin: 4px auto;
+}
+#navigation {
+  position: absolute;
+  bottom: 100%;
+  width: 100%;
+  max-height: calc(100dvh - 50px);
+  overflow: auto;
+  background: black;
+  text-transform: uppercase;
+  font:
+    500 12px/16px Montserrat,
+    sans-serif;
+}
+nav button[aria-expanded="false"] + div {
+  display: none;
+}
+#navigation :is(a, summary) {
+  display: block;
+  border-top: 1px solid #312a2a;
+  padding: 11px 20px;
+}
+#navigation details a {
+  padding-left: 36px;
+}
+#navigation > a:first-child,
+#navigation a:hover {
+  color: var(--accent);
+}
+nav summary:after {
+  display: inline-block;
+  content: "";
+  margin-left: 6px;
+  border: 4px solid transparent;
+  border-top-color: currentColor;
+  vertical-align: sub;
+}
+.feedback {
+  padding: 55px 15px 110px;
+  background: url(../assets/backgrounds/right-quote-sign.svg) left 50px / min(26%, 475px) auto no-repeat;
+}
+.feedback h2 {
+  margin-bottom: 50px;
+}
+.paper {
+  position: relative;
+  display: grid;
+  max-width: 980px;
+  margin: auto;
+  border: var(--stroke);
+  background: white;
+  box-shadow: 0 14px 65px #0002;
+  border-radius: 5px;
+  padding: 30px 15px;
+}
+.paper:before,
+.paper:after {
+  content: "";
+  position: absolute;
+  inset: -16px 6% 40%;
+  border: 1px solid #0001;
+  box-shadow: 0 0 40px #0001;
+  z-index: -1;
+  border-radius: 5px;
+}
+.paper:after {
+  inset: -30px 13% 45%;
+}
+.paper ul {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  align-items: start;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.paper li {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  padding: 6px 15px 25px;
+  color: #818898;
+  font-size: 14px;
+  line-height: 1.21;
+  overflow-wrap: anywhere;
+}
+.paper li p {
+  font-weight: bold;
+  margin: 40px 0 25px;
+  color: var(--navy);
+}
+.paper a {
+  text-decoration: underline;
+  color: var(--navy);
+}
+.pager {
+  display: grid;
+  grid-template-columns: 44px auto 44px;
+  place-content: center;
+  align-items: center;
+  gap: 24px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  font-size: 28px;
+  color: #ddd;
+  font-weight: 400;
+}
+.pager b {
+  font-weight: 400;
+}
+.pager button {
+  height: 44px;
+}
+.pager button:before {
+  display: block;
+  content: "";
+  width: 20px;
+  height: 20px;
+  margin: auto;
+  transform: rotate(45deg);
+  border: solid var(--navy);
+  border-width: 0 0 1px 1px;
+}
+.pager button:last-child:before {
+  transform: rotate(225deg);
+}
+.pager button:hover:before {
+  border-color: var(--accent);
+}
+.customers {
+  overflow: hidden;
+  text-align: center;
+}
+.customers h2 {
+  margin-bottom: 12px;
+}
+.customers p {
+  width: min(94%, 710px);
+  margin: 0 auto 30px;
+}
+.customers > div {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--card);
+  --card: clamp(164px, 22vw, 282px);
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.customers > div + div {
+  padding-left: calc(var(--card) + 10px);
+}
+.customers span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.85;
+  border: var(--stroke);
+  border-radius: 5px;
+}
+.customers img {
+  width: 79%;
+}
+.questions {
+  padding-block: 65px;
+  counter-reset: q;
+}
+.questions details {
+  border: 3px solid transparent;
+  counter-increment: q;
+  padding: 10px 15px 10px 30px;
+}
+.questions details[open] {
+  border-color: var(--accent);
+}
+.questions summary {
+  font-weight: bold;
+  color: var(--navy);
+  font-size: 18px;
+  line-height: 1.22;
+  position: relative;
+}
+.questions summary:before {
+  position: absolute;
+  content: counter(q) ".";
+  font-size: 12px;
+  color: #828a9b;
+  right: calc(100% + 4px);
+  top: 4px;
+}
+.questions :is([open] summary, summary:hover) {
+  color: var(--accent);
+}
+.questions p {
+  margin-top: 10px;
+}
+footer {
+  background:
+    url(../assets/backgrounds/D-flying.svg) top center/154px auto no-repeat,
+    url(../assets/backgrounds/D-footer.svg) right bottom/145px auto no-repeat,
+    var(--night);
+  margin-bottom: 50px;
+}
+.contact-grid {
+  font-size: 14px;
+  padding-block: 35px 75px;
+}
+.contact-grid h2 {
+  line-height: 1.24;
+  margin-bottom: 20px;
+}
+.contact-grid p {
+  opacity: 0.74;
+  line-height: 1.55;
+  text-align: justify;
+}
+address {
+  font-style: normal;
+  font-weight: 700;
+  margin-top: 30px;
+}
+address a {
+  display: block;
+  padding-left: 40px;
+  background: url(../assets/backgrounds/mail.svg) 4px center/18px auto no-repeat;
+  text-decoration: underline;
+}
+address a:first-child {
+  font-size: 24px;
+  background-image: url(../assets/backgrounds/phone.svg);
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+form {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+form label > span {
+  position: absolute;
+  clip-path: inset(50%);
+}
+form :is(input, textarea) {
+  display: block;
+  width: 100%;
+  min-height: 54px;
+  padding: 15px 24px;
+  border: 1px solid #fff5;
+  border-radius: 5px;
+  background: transparent;
+}
+form textarea {
+  height: 154px;
+  resize: vertical;
+}
+form ::placeholder {
+  color: white;
+  opacity: 1;
+}
+.agree {
+  display: grid;
+  grid-template-columns: 24px auto;
+  gap: 12px;
+  margin: 5px 0 15px;
+  font-size: 12px;
+}
+.agree input {
+  color-scheme: dark;
+  min-height: 24px;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.agree :is(a, sup) {
+  color: var(--accent);
+}
+form .action:hover {
+  background: #c63421;
+}
+.end {
+  border-top: 1px solid #fff4;
+  padding: 55px 0 95px;
+  color: #fffc;
+}
+.networks {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.networks a {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  background: var(--accent);
+  border-radius: 5px;
+}
+@media (min-width: 940px) {
+  nav {
+    position: relative;
+    grid-template-columns: 174px 1fr;
+    gap: clamp(30px, 5vw, 76px);
+    inset: auto;
+    background: none;
+    padding: 0;
+    height: 30px;
+  }
+  nav button {
+    display: none;
+  }
+  nav #navigation {
+    position: static;
+    overflow: visible;
+    background: none;
+    display: flex;
+    gap: clamp(12px, 1.8vw, 30px);
+    margin-top: 8px;
+  }
+  #navigation :is(summary, a) {
+    border: 0;
+    padding: 5px 0;
+    border-bottom: 3px solid transparent;
+  }
+  #navigation > a:first-child,
+  #navigation > a:hover,
+  #navigation details[open] summary {
+    color: white;
+    border-color: var(--accent);
+  }
+  nav details {
+    position: relative;
+  }
+  nav details div {
+    position: absolute;
+    top: 100%;
+    background: var(--accent);
+    width: 221px;
+    padding-block: 10px;
+  }
+  #navigation details a {
+    padding: 3.5px 21px;
+    border: 0;
+  }
+  #navigation details a:hover {
+    background: #d13018;
+    color: white;
+  }
+  .questions {
+    padding-top: 130px;
+  }
+  .feedback {
+    padding-block: 100px 160px;
+  }
+  .feedback h2 {
+    margin-bottom: 115px;
+  }
+  .paper {
+    grid-template-columns: 66.5% 1fr;
+    padding: 65px 0;
+  }
+  .paper li {
+    padding: 15px 9% 15px 19.5%;
+  }
+  .pager {
+    border: none;
+    border-left: 1px solid #ccc;
+    padding: 0;
+  }
+  .paper:before {
+    top: -40px;
+  }
+  .paper:after {
+    top: -70px;
+  }
+  footer {
+    margin: 0;
+    background-size:
+      290px auto,
+      469px auto,
+      auto;
+  }
+  .contact-grid h2,
+  .contact-grid p {
+    text-align: left;
+  }
+  .contact-grid h2 {
+    font-size: 42px;
+  }
+  address {
+    margin-top: 140px;
+    font-size: 18px;
+  }
+  address a:first-child {
+    font-size: 32px;
+  }
+  .end {
+    padding-bottom: 35px;
+  }
+}
+
+form input[type="checkbox"] {
+  appearance: none;
+  border: 2px solid #fff7;
+  border-radius: 4px;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+}
+form input[type="checkbox"]:checked {
+  appearance: auto;
+  accent-color: #f14d34;
+}
+form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+form output:not(:empty) {
+  display: block;
+  font-size: 14px;
+  line-height: 1.45;
+  color: white;
+  padding: 6px 0;
+}
